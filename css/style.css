@@ -84,3 +84,9 @@ footer{background:var(--g);color:#e8f5dc;padding:36px 0;font-size:.92rem}footer 
 #jnct .gr{grid-auto-rows:max-content}
 #jnct .c p:last-child,#jnct .c ul:last-child{margin-bottom:0}
 @media(max-width:900px){.gr,.two{align-items:start}.c,.bg{height:fit-content}}
+
+
+/* Partnership cards: size to content, avoid tall empty card bottoms */
+#jnct .gr{align-items:start;grid-auto-rows:auto}
+#jnct .gr>.c{height:auto;min-height:0;align-self:start}
+#jnct .gr>.c p:last-child,#jnct .gr>.c ul:last-child{margin-bottom:0}
